@@ -1,0 +1,20 @@
+
+Call:
+glm(formula = cbind(native_observations, introduced_observations) ~ 
+    Imp_P, family = quasibinomial(link = "logit"), data = train_data)
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  1.236913   0.105079  11.771  < 2e-16 ***
+Imp_P       -0.030632   0.003408  -8.989 8.61e-15 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 7.053625)
+
+    Null deviance: 1453.82  on 110  degrees of freedom
+Residual deviance:  811.49  on 109  degrees of freedom
+AIC: NA
+
+Number of Fisher Scoring iterations: 4
+
